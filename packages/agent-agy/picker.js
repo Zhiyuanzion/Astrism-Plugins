@@ -18,6 +18,75 @@ const EMBEDDED_EFFORT_DISPLAY = {
 };
 const DEFAULT_ORCH_LEVELS = ["low", "medium", "high", "xhigh"];
 
+// Subatomic particle effort icons for Antigravity (viewBox 0 0 24 24):
+// low -> Quark, medium -> Electron, high -> Proton, xhigh -> Atom
+const AGY_PARTICLE_ICONS = {
+  low: {
+    name: "夸克",
+    shape:
+      '<circle cx="12" cy="12.6" r="5.6" fill="none" stroke-width="1.5" opacity=".45"/>' +
+      '<circle cx="12" cy="6.6" r="3" fill="currentColor" stroke="none"/>' +
+      '<circle cx="6.8" cy="15.6" r="3" fill="currentColor" stroke="none"/>' +
+      '<circle cx="17.2" cy="15.6" r="3" fill="currentColor" stroke="none"/>',
+  },
+  medium: {
+    name: "电子",
+    shape:
+      '<circle cx="12" cy="12" r="6.8" fill="currentColor" fill-opacity=".14" stroke-width="1.65"/>' +
+      '<text x="12" y="11.9" text-anchor="middle" dominant-baseline="central" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10.5" font-weight="700" fill="currentColor" stroke="none">e</text>',
+  },
+  high: {
+    name: "质子",
+    shape:
+      '<circle cx="12" cy="12" r="9.4" fill="currentColor" fill-opacity=".18" stroke-width="1.65"/>' +
+      '<text x="9.6" y="13.1" text-anchor="middle" dominant-baseline="central" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10.2" font-weight="700" fill="currentColor" stroke="none">H</text>' +
+      '<path d="M16.2 6.8v3.6M14.4 8.6h3.6" stroke-width="1.55"/>',
+  },
+  xhigh: {
+    name: "原子",
+    shape:
+      '<ellipse cx="12" cy="12" rx="9.4" ry="4.1" stroke-width="1.45"/>' +
+      '<ellipse cx="12" cy="12" rx="9.4" ry="4.1" transform="rotate(60 12 12)" stroke-width="1.45"/>' +
+      '<ellipse cx="12" cy="12" rx="9.4" ry="4.1" transform="rotate(120 12 12)" stroke-width="1.45"/>' +
+      '<circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/>',
+  },
+};
+
+const ORBIT_STOP_VALUES = ["low", "medium", "high", "xhigh", "max", "ultra"];
+
+function mountAgyParticleOrbit(host, options) {
+  const orbit = options.mountOrbit(host, options);
+  const stopButtons = [...host.querySelectorAll("[data-orbit-index]")];
+  stopButtons.forEach((btn, idx) => {
+    const val = ORBIT_STOP_VALUES[idx];
+    const particle = AGY_PARTICLE_ICONS[val];
+    if (!particle) return;
+    const svgEl = btn.querySelector("svg");
+    if (svgEl) svgEl.innerHTML = particle.shape;
+  });
+
+  const relabel = () => {
+    stopButtons.forEach((btn, idx) => {
+      const particle = AGY_PARTICLE_ICONS[ORBIT_STOP_VALUES[idx]];
+      if (!particle) return;
+      const cur = btn.getAttribute("aria-label") || "";
+      const sep = cur.indexOf(" · ");
+      if (sep >= 0) {
+        const nextDesc = `${particle.name}${cur.slice(sep)}`;
+        btn.setAttribute("aria-label", nextDesc);
+        btn.title = nextDesc;
+      }
+    });
+  };
+
+  return {
+    paint(next) {
+      orbit.paint(next);
+      relabel();
+    },
+  };
+}
+
 // First 5 periods of the periodic table (1 H .. 54 Xe).
 // Row 5 fades softly at the bottom unless an element in it is active/available.
 const PERIODIC_ELEMENTS = [
@@ -355,6 +424,42 @@ function entryKey(entry) {
       : `opt:${entry.option?.value || ""}`;
 }
 
+function fitPeriodicPopover(menu) {
+  if (!menu?.classList?.contains?.("agy-periodic-popover") || typeof menu.closest !== "function") return;
+  const host = menu.parentElement;
+  const stage = menu.closest(".new-chat-stage, .chat-stage, .herdr-chat-main, .herdr-chat, main");
+  if (!stage || !host) return;
+  const stageRect = stage.getBoundingClientRect();
+  const hostRect = host.getBoundingClientRect();
+  if (stageRect.width <= 0) return;
+
+  // Compute available width from the popover's left anchor to the right edge of the chat column.
+  const leftAnchor = Math.max(stageRect.left + 10, hostRect.left);
+  const availFromAnchor = stageRect.right - leftAnchor - 12;
+  const maxStageW = stageRect.width - 24;
+  const targetW = Math.floor(Math.max(320, Math.min(620, availFromAnchor > 340 ? availFromAnchor : maxStageW)));
+
+  menu.style.width = `${targetW}px`;
+  // If anchor is too close to the right edge, shift menu left so it stays fully inside stage.
+  const overflowRight = (hostRect.left + targetW) - (stageRect.right - 12);
+  if (overflowRight > 0) {
+    const maxShift = Math.max(0, hostRect.left - (stageRect.left + 12));
+    menu.style.left = `${-Math.min(overflowRight, maxShift)}px`;
+  } else {
+    menu.style.removeProperty("left");
+  }
+
+  const compact = targetW < 540;
+  const tight = targetW < 450;
+  menu.classList.toggle("is-compact-pt", compact);
+  menu.classList.toggle("is-tight-pt", tight);
+
+  const pad = tight ? 16 : compact ? 20 : 24;
+  const gap = tight ? 2 : compact ? 2.5 : 3;
+  const cellH = Math.max(22, Math.min(32, Math.floor((targetW - pad - 17 * gap) / 18) + 1));
+  menu.style.setProperty("--agy-pt-row", `${cellH}px`);
+}
+
 export const agyPicker = {
   id: "agy",
   disableFlyout: true,
@@ -364,7 +469,23 @@ export const agyPicker = {
   keepOpen: isOrchestratorModel,
 
   mount({ menu, list }) {
-    if (menu) menu.classList.add("agy-periodic-popover");
+    if (menu) {
+      menu.classList.add("agy-periodic-popover");
+      if (!menu._agyResizeBound && typeof ResizeObserver !== "undefined") {
+        menu._agyResizeBound = true;
+        const stage = menu.closest(".new-chat-stage, .chat-stage, .herdr-chat-main, .herdr-chat, main");
+        if (stage) {
+          const ro = new ResizeObserver(() => {
+            if (!menu.isConnected) {
+              ro.disconnect();
+              return;
+            }
+            if (!menu.classList.contains("is-hidden")) fitPeriodicPopover(menu);
+          });
+          ro.observe(stage);
+        }
+      }
+    }
     if (list && !list._agyHoverBound) {
       list._agyHoverBound = true;
       const updatePreview = (target) => {
@@ -437,6 +558,10 @@ export const agyPicker = {
     }
 
     menu?.classList.add("agy-periodic-popover");
+    fitPeriodicPopover(menu);
+    if (typeof requestAnimationFrame === "function") {
+      requestAnimationFrame(() => fitPeriodicPopover(menu));
+    }
     if (countEl) countEl.textContent = String(hasQuery ? groupedEntries.length : allEntries.length);
 
     if (hasQuery && !matches.length) {
@@ -567,6 +692,10 @@ export const agyPicker = {
     return true;
   },
 
+  mountEffort(host, options) {
+    return mountAgyParticleOrbit(host, options);
+  },
+
   matchModel(models, modelId) {
     return models.find((m) => m.label === modelId || m.id === modelId) || null;
   },
@@ -691,16 +820,18 @@ export const agyPicker = {
         planHost.addEventListener("click", (e) => e.stopPropagation());
         execHost.addEventListener("click", (e) => e.stopPropagation());
 
-        ctrl.planOrbit = mountOrbit(planOrbitEl, {
+        ctrl.planOrbit = mountAgyParticleOrbit(planOrbitEl, {
           ordinary: true,
+          mountOrbit,
           onEffort: (effort) => {
             if (!effort) return;
             ctrl.state.planEffort = effort;
             emit();
           },
         });
-        ctrl.execOrbit = mountOrbit(execOrbitEl, {
+        ctrl.execOrbit = mountAgyParticleOrbit(execOrbitEl, {
           ordinary: true,
+          mountOrbit,
           onEffort: (effort) => {
             if (!effort) return;
             ctrl.state.execEffort = effort;
