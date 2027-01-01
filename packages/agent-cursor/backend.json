@@ -1,0 +1,55 @@
+{
+  "agent": {
+    "key": "cursor",
+    "aliases": [
+      "cursor-agent"
+    ],
+    "dispatchKey": "cursor",
+    "galaxiaAgentType": "cursor",
+    "displayName": "Cursor",
+    "fullName": "Cursor Coding Agent",
+    "mcpTransport": "acp",
+    "registryId": "cursor",
+    "definition": {
+      "permissions": [
+        {
+          "value": "inherit",
+          "label": "跟随 Cursor",
+          "hint": "使用 Cursor 当前的配置",
+          "danger": false
+        }
+      ],
+      "thinkingLevels": [],
+      "thinkingEmbedded": false,
+      "supportsApprovals": true,
+      "supportsStreaming": true,
+      "supportsContinue": true,
+      "continueRequiresCwd": true,
+      "supportsSteer": false,
+      "supportsAttachments": true,
+      "maxImageBytes": null,
+      "supportsNativeSystemPrompt": false,
+      "supportsCatalog": true,
+      "fields": [
+        {
+          "key": "cli_path",
+          "label": "CLI 可执行路径",
+          "type": "text",
+          "default": "",
+          "placeholder": "留空使用 ACP Registry 或自动探测"
+        }
+      ]
+    },
+    "runtime": {
+      "builtinAcp": true,
+      "catalog": "acp",
+      "catalogDiscovery": "selected"
+    }
+  },
+  "backend": {
+    "program": "bin/agent",
+    "commands": [
+      "capabilities"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[package]
+name = "astrism-agent-cursor"
+version = "0.1.0"
+edition = "2021"
+license-file = "../../LICENSE"
+publish = false
+
+[dependencies]
+astrism-runtime = { git = "https://github.com/Zhiyuanzion/Astrism.git", rev = "f3d2354ed4e3653d8b690c8504ee62aaa1ba46a0" }
+astrism-adapter-runtime = { git = "https://github.com/Zhiyuanzion/Astrism.git", rev = "f3d2354ed4e3653d8b690c8504ee62aaa1ba46a0" }
+serde_json = "1"
+tokio = { version = "1", features = ["rt", "macros"] }
+
+[profile.release]
+strip = true
+opt-level = "s"

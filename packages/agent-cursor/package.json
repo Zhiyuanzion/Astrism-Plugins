@@ -1,0 +1,31 @@
+{
+  "id": "agent-cursor",
+  "name": "Cursor",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "author": "Astrism",
+  "category": "本地代理",
+  "icon": "terminal",
+  "accent": "blue",
+  "description": "通过官方 ACP Registry 接入 Cursor Coding Agent。",
+  "firstInstall": false,
+  "permissions": [
+    "settings",
+    "commands",
+    "services",
+    "native"
+  ],
+  "commands": [
+    "capabilities"
+  ],
+  "services": [
+    "agent:cursor"
+  ],
+  "presentation": {
+    "shortName": "Cursor",
+    "theme": {
+      "color": "#64748b",
+      "badge": "CURSOR"
+    }
+  }
+}
