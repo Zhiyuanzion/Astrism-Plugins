@@ -1,0 +1,17 @@
+{
+  "id": "swarm-rooms",
+  "apiVersion": 2,
+  "name": "多代理群聊",
+  "version": "1.0.0",
+  "description": "多 Agent 协同群聊（Swarm Rooms）：在独立群聊房间中拉入多个 Agent 成员，支持 @成员 点名、自动接力协作、独立模型/思考等级配置与项目目录绑定。",
+  "category": "多代理协作",
+  "icon": "galaxia",
+  "accent": "teal",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/swarm-rooms-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "7c0144411bfee45474a7edd6b2b538fde1f0645f708d0a0f36e963ac2b28cb86",
+  "source": "astrism"
+}

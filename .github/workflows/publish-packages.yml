@@ -66,41 +66,25 @@ jobs:
           $base = "https://github.com/${{ github.repository }}/releases/download/$env:RELEASE_TAG"
           node tools/package-runtime.mjs --out dist --release-assets release-assets --base-url $base
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          node ../market/tools/prepare-catalog.mjs release-assets dist/installer/plugins/catalog.json ../market/icons "${{ github.repository }}"
+          python ../market/tools/package-market.py release-assets dist/installer/plugins/catalog.json market-assets ../market "$env:RELEASE_TAG" --repo "${{ github.repository }}"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          # Bootstrap contains only default local modules plus optional remote offers.
-          Compress-Archive -Path dist/installer/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-bootstrap.zip
-          Compress-Archive -Path dist/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-offline.zip
-          Get-ChildItem release-assets -File | Sort-Object Name | ForEach-Object {
-            $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
-            "$h  $($_.Name)"
-          } | Set-Content release-assets/SHA256SUMS.txt -Encoding ascii
       - name: Publish packages to marketplace releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.release.outputs.tag }}
           target_commitish: ${{ github.sha }}
           name: Plugin packages · ${{ steps.release.outputs.tag }}
-          body: "Built from Astrism source commit ${{ steps.release.outputs.sha }}. Includes the plugin manifests, native backends, offline archive, and default-module bootstrap."
+          body: "Built from Astrism source commit ${{ steps.release.outputs.sha }}. Includes one installable ZIP per plugin and the default-module bootstrap."
           prerelease: true
           draft: false
-          files: astrism/release-assets/*
+          files: astrism/market-assets/*
           fail_on_unmatched_files: true
       - name: Refresh discoverable catalog
         shell: pwsh
         run: |
-          $path = "market/catalog/windows-x86_64.json"
-          $new = Get-Content astrism/release-assets/plugin-catalog-windows-x86_64.json -Raw | ConvertFrom-Json
-          if (Test-Path $path) {
-            $old = Get-Content $path -Raw | ConvertFrom-Json
-            $ids = @($new.packages | ForEach-Object { $_.id })
-            $independent = @($old.packages | Where-Object { $_.source -ne 'astrism' -and $_.id -notin $ids })
-            $new.packages = @($new.packages) + $independent
-          }
-          $new | ConvertTo-Json -Depth 40 | Set-Content $path -Encoding utf8NoBOM
           git -C market config user.name "github-actions[bot]"
           git -C market config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C market add catalog/windows-x86_64.json icons
+          git -C market add catalog/windows-x86_64.json packages README.md
           git -C market diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
             git -C market commit -m "Update Windows plugin catalog"

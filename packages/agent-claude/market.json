@@ -1,0 +1,24 @@
+{
+  "id": "agent-claude",
+  "apiVersion": 2,
+  "name": "Claude Code",
+  "version": "1.0.0",
+  "description": "本地 Claude Code CLI 代理插件，提供独立权限模式、思考等级（low/medium/high/max）、工具白名单与参数配置。",
+  "category": "本地代理",
+  "icon": "blocks",
+  "accent": "violet",
+  "author": "Astrism",
+  "presentation": {
+    "shortName": "Claude",
+    "theme": {
+      "color": "#d97706",
+      "badge": "CC"
+    }
+  },
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-claude-windows-x86_64.zip",
+  "logo": "logo.webp",
+  "format": "zip",
+  "sha256": "685c9c116299c5d6266a1aa782353561267f1283a98307f87db69bf56df2253f",
+  "firstInstall": false,
+  "source": "astrism"
+}

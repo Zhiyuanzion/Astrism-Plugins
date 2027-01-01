@@ -1,0 +1,17 @@
+{
+  "id": "trail",
+  "apiVersion": 2,
+  "name": "Trail",
+  "version": "1.1.0",
+  "description": "实时追踪 Agent 的文件修改，在项目文件和代码预览中跟随编辑，补充脚本和终端写入记录。",
+  "category": "开发工具",
+  "icon": "trail",
+  "accent": "blue",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/trail-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "287eb170e84969e179ddc77b4718bd82945f7405a28f844afdbdf0b7d69f245f",
+  "source": "astrism"
+}

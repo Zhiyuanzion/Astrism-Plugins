@@ -1,0 +1,17 @@
+{
+  "id": "local-llm",
+  "apiVersion": 2,
+  "name": "本地推理",
+  "version": "1.0.0",
+  "description": "自动探测并实时监控本机 PolyStrata、llama.cpp、Ollama、LM Studio 等推理引擎的模型、上下文、显存、槽位与吞吐状态。",
+  "category": "模型服务",
+  "icon": "local-llm",
+  "accent": "teal",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/local-llm-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "046d241714803f5b64a034705be4b67422542afbc0d78ae80af61993350ee03f",
+  "source": "astrism"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stella",
+  "apiVersion": 2,
+  "name": "Stella 助手",
+  "version": "1.0.0",
+  "description": "个人 AI 搭档与本地工作台助手（Stella）：支持 Work / Chat 双模式切换、本地文件读写与命令执行、与 Agent 会话直接通信、长期记忆管理与定时任务。",
+  "category": "个人助手与编排",
+  "icon": "stella",
+  "accent": "blue",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/stella-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "f7401070c696f625808ad04e64fdde08f26d88aff5b5ed713403393151946dac",
+  "source": "astrism"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "galaxia",
+  "apiVersion": 2,
+  "name": "Galaxia 集群",
+  "version": "1.0.0",
+  "description": "多代理星图协作集群（Galaxia & Dispersion）：支持通过 Stella 或 /galaxia 发起色散拆解（确认后色散 / 全自动色散）、实时星图画布、Lumen 卫星态与子代理抽屉插话控制。",
+  "category": "多代理协作",
+  "icon": "galaxia",
+  "accent": "gold",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/galaxia-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "448dfb785c9e47dc66dd1a440ace7aed770249216678d2443a0f58a8f4f6dc9a",
+  "source": "astrism"
+}

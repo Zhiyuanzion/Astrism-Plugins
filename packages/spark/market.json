@@ -1,0 +1,18 @@
+{
+  "id": "spark",
+  "apiVersion": 2,
+  "name": "Spark 输入预测",
+  "version": "2.0.0",
+  "description": "下一句预测：Efficient 使用精简上下文，Boost 复用实际模型请求或原生会话分支。",
+  "category": "交互增强",
+  "icon": "spark",
+  "accent": "amber",
+  "author": "Astrism",
+  "defaultDisabled": true,
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/spark-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "03230e019b6e584ad012289573434561305fa1dcbe2d3dc63f9e7553a80a1abb",
+  "source": "astrism"
+}

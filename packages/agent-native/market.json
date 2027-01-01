@@ -1,0 +1,25 @@
+{
+  "id": "agent-native",
+  "apiVersion": 2,
+  "name": "Aureole",
+  "version": "1.0.0",
+  "description": "独立的内置 Agent，通过 Astrism 模型网关选择模型，在应用中执行内置工具；不启动 CLI、Herdr 或 MCP 服务。",
+  "category": "本地代理",
+  "icon": "aster",
+  "accent": "blue",
+  "author": "Astrism",
+  "firstInstall": false,
+  "presentation": {
+    "shortName": "Aureole",
+    "theme": {
+      "color": "#6989b8",
+      "badge": "A"
+    },
+    "magpieMatchesAny": true
+  },
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-native-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "ea95e6aafe869dadf2fa47b5fdfb96d7f34155e33b4fe3fb3ffdec681d73beec",
+  "source": "astrism"
+}

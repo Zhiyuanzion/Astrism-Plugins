@@ -1,0 +1,27 @@
+{
+  "id": "agent-agy",
+  "apiVersion": 2,
+  "name": "Antigravity",
+  "version": "1.0.0",
+  "description": "Antigravity (agy) · 原生 ACP 代理插件，提供独立权限与模型思考配置。",
+  "category": "本地代理",
+  "icon": "compass",
+  "accent": "violet",
+  "author": "Astrism",
+  "presentation": {
+    "shortName": "Antigravity",
+    "theme": {
+      "color": "#256ce0",
+      "badge": "AGY"
+    },
+    "fuzzyKeywords": [
+      "gemini"
+    ]
+  },
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-agy-windows-x86_64.zip",
+  "logo": "logo.webp",
+  "format": "zip",
+  "sha256": "0ad22835286d90f25f91a3a34b68eaee4265741979954a8dfdf6bd78c981cc38",
+  "firstInstall": false,
+  "source": "astrism"
+}

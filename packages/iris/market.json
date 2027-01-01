@@ -1,0 +1,17 @@
+{
+  "id": "iris",
+  "apiVersion": 2,
+  "name": "Iris 可视化",
+  "version": "2.1.0",
+  "description": "三档可视化渲染引擎（Light 轻量声明式 / Standard 互动与状态持久化 / Boost 受限沙箱自定义界面），在对话流中安全呈现卡片、指标、可排序筛选表格、选项卡、清单、表单、SVG 图表与沙箱交互应用。",
+  "category": "界面渲染",
+  "icon": "iris",
+  "accent": "violet",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/iris-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "d6299c35a04dac4536e87bb9b9e49596b21c515729ffa9bc403fe5b131df774f",
+  "source": "astrism"
+}

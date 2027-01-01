@@ -1,0 +1,18 @@
+{
+  "id": "polarizer",
+  "apiVersion": 2,
+  "name": "Polarizer",
+  "version": "1.0.0",
+  "description": "模型请求脱敏与响应还原。敏感内容仅在本机保存加密指纹。",
+  "category": "模型服务",
+  "icon": "polarizer",
+  "accent": "blue",
+  "author": "Astrism",
+  "defaultDisabled": true,
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/polarizer-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "23b2439f78009ff77b9d9d05a41197b19bad9b17add948729930cf5218a35674",
+  "source": "astrism"
+}

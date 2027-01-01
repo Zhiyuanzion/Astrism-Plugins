@@ -1,0 +1,18 @@
+{
+  "id": "magpie",
+  "apiVersion": 2,
+  "name": "Magpie",
+  "version": "1.0.0",
+  "description": "查看订阅额度、用量趋势、模型列表，并统一管理已接入 Agent 的 Magpie 资源库（Skills、MCP 与插件）。",
+  "category": "模型服务",
+  "icon": "magpie",
+  "accent": "blue",
+  "author": "Astrism",
+  "defaultDisabled": true,
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/magpie-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "684a0c06ad3357061408d593a3f4ca70c1731f758a7a9e2fdfbd81db6ac116fa",
+  "source": "astrism"
+}

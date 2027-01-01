@@ -1,0 +1,25 @@
+{
+  "id": "agent-omp",
+  "apiVersion": 2,
+  "name": "OMP",
+  "version": "1.0.0",
+  "description": "OMP · 原生 ACP 代理插件，提供独立权限模式与思考等级配置。",
+  "category": "本地代理",
+  "icon": "compass",
+  "accent": "teal",
+  "author": "Astrism",
+  "presentation": {
+    "shortName": "OMP",
+    "theme": {
+      "color": "#7c3aed",
+      "badge": "OMP"
+    },
+    "magpieMatchesAny": true
+  },
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-omp-windows-x86_64.zip",
+  "logo": "logo.png",
+  "format": "zip",
+  "sha256": "c2ad98762d696605c4d8869f28365cc412fac2016e76f294167691e1f286594c",
+  "firstInstall": false,
+  "source": "astrism"
+}

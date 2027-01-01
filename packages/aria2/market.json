@@ -1,0 +1,17 @@
+{
+  "id": "aria2",
+  "apiVersion": 2,
+  "name": "aria2",
+  "version": "1.0.0",
+  "description": "添加、暂停和管理下载任务，在顶栏查看实时速度。为 Stella 提供下载和定时任务支持。",
+  "category": "下载",
+  "icon": "aria2",
+  "accent": "teal",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/aria2-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "62e5ad49f0e9289bc7c610dcbbf83a80ac63aa14c29104a759808792edb55efe",
+  "source": "astrism"
+}

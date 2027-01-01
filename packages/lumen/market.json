@@ -1,0 +1,17 @@
+{
+  "id": "lumen",
+  "apiVersion": 2,
+  "name": "Lumen",
+  "version": "1.1.0",
+  "description": "双层 Lumen 工作区状态系统：提供项目级（Git 状态、项目需求、项目轨迹）与会话级（目标、摘要、需求、轨迹）隔离状态，内嵌于侧栏项目头与对话顶栏。",
+  "category": "项目状态",
+  "icon": "lumen",
+  "accent": "blue",
+  "author": "Astrism",
+  "firstInstall": false,
+  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/lumen-windows-x86_64.zip",
+  "logo": "logo.svg",
+  "format": "zip",
+  "sha256": "925fef2b4d7ed72f7e3cd162347b603fc6a00f1c093c1d276ce466ed6238ab34",
+  "source": "astrism"
+}
