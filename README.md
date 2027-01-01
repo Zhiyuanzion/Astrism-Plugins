@@ -1,47 +1,38 @@
 # Astrism Plugins
 
-Independent marketplace for [Astrism](https://github.com/Zhiyuanzion/Astrism). Plugins are installed at runtime, not compiled into the desktop application.
+Independent marketplace for [Astrism](https://github.com/Zhiyuanzion/Astrism).
 
-## Catalog
+Each plugin has its own directory containing `package.hub.json`, editable JS/CSS/assets, logo, and the compiled backend for platforms where it needs one. Astrism downloads the directory's files via the manifest. No plugin ZIP or GitHub Release is required.
 
-- Windows x86_64: [catalog/windows-x86_64.json](catalog/windows-x86_64.json)
-- API version: 2
+- [Windows x86_64 catalog](catalog/windows-x86_64.json)
+- Update the plugin directory and commit it. The app refreshes the catalog at runtime.
+- [Build selected Astrism plugins](https://github.com/Zhiyuanzion/Astrism-Plugins/actions/workflows/publish-packages.yml) to regenerate their runtime files from source.
 
-The catalog contains lightweight discovery metadata and a `packageUrl` pointing to one complete installable ZIP. Each ZIP includes its V2 manifest and its declared backend (if needed). Use versioned release URLs, not `latest`. External agents are optional installs; adding a catalog entry does not install or enable anything automatically.
-
-Install from Astrism's marketplace, or download a single ZIP and import it into Astrism. Packages may subsequently be published independently; the main application can refresh this index without recompilation.
-
-See the Astrism repository for the Hub Plugin API and package build tooling. License: MITNC 1.1.
-
-## Publishing a core package set
-
-Run the [publish workflow](https://github.com/Zhiyuanzion/Astrism-Plugins/actions/workflows/publish-packages.yml) with an exact Astrism source SHA and version. It builds and publishes the independent Windows ZIP packages, default-module bootstrap, checksums, and per-plugin logos in this repository. The catalog pins the published default-module bootstrap and its SHA-256. Astrism desktop releases consume that package set independently of the desktop version; they do not publish plugin files themselves.
-
-An independent optional plugin can publish its own artifacts and update the marketplace catalog without recompiling Astrism.
+License: MITNC 1.1.
 
 <!-- marketplace:start -->
 ## Plugins
 
-| Plugin | Download |
+| Plugin | Manifest |
 | --- | --- |
-| [Antigravity](packages/agent-agy/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-agy-windows-x86_64.zip) |
-| [Claude Code](packages/agent-claude/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-claude-windows-x86_64.zip) |
-| [Codex](packages/agent-codex/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-codex-windows-x86_64.zip) |
-| [DSH](packages/agent-dsh/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-dsh-windows-x86_64.zip) |
-| [Kimi Code](packages/agent-kimi/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-kimi-windows-x86_64.zip) |
-| [Aureole](packages/agent-native/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-native-windows-x86_64.zip) |
-| [OMP](packages/agent-omp/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-omp-windows-x86_64.zip) |
-| [Pi](packages/agent-pi/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-pi-windows-x86_64.zip) |
-| [aria2](packages/aria2/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/aria2-windows-x86_64.zip) |
-| [Galaxia 集群](packages/galaxia/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/galaxia-windows-x86_64.zip) |
-| [Iris 可视化](packages/iris/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/iris-windows-x86_64.zip) |
-| [本地推理](packages/local-llm/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/local-llm-windows-x86_64.zip) |
-| [Lumen](packages/lumen/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/lumen-windows-x86_64.zip) |
-| [Magpie](packages/magpie/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/magpie-windows-x86_64.zip) |
-| [Mirage 记忆](packages/mirage/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/mirage-windows-x86_64.zip) |
-| [Polarizer](packages/polarizer/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/polarizer-windows-x86_64.zip) |
-| [Spark 输入预测](packages/spark/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/spark-windows-x86_64.zip) |
-| [Stella 助手](packages/stella/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/stella-windows-x86_64.zip) |
-| [多代理群聊](packages/swarm-rooms/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/swarm-rooms-windows-x86_64.zip) |
-| [Trail](packages/trail/) | [ZIP](https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/trail-windows-x86_64.zip) |
+| [Antigravity](packages/agent-agy/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-agy/package.hub.json) |
+| [Claude Code](packages/agent-claude/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-claude/package.hub.json) |
+| [Codex](packages/agent-codex/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-codex/package.hub.json) |
+| [DSH](packages/agent-dsh/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-dsh/package.hub.json) |
+| [Kimi Code](packages/agent-kimi/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-kimi/package.hub.json) |
+| [Aureole](packages/agent-native/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-native/package.hub.json) |
+| [OMP](packages/agent-omp/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-omp/package.hub.json) |
+| [Pi](packages/agent-pi/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-pi/package.hub.json) |
+| [aria2](packages/aria2/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/aria2/package.hub.json) |
+| [Galaxia 集群](packages/galaxia/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/galaxia/package.hub.json) |
+| [Iris 可视化](packages/iris/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/iris/package.hub.json) |
+| [本地推理](packages/local-llm/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/local-llm/package.hub.json) |
+| [Lumen](packages/lumen/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/lumen/package.hub.json) |
+| [Magpie](packages/magpie/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/magpie/package.hub.json) |
+| [Mirage 记忆](packages/mirage/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/mirage/package.hub.json) |
+| [Polarizer](packages/polarizer/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/polarizer/package.hub.json) |
+| [Spark 输入预测](packages/spark/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/spark/package.hub.json) |
+| [Stella 助手](packages/stella/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/stella/package.hub.json) |
+| [多代理群聊](packages/swarm-rooms/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/swarm-rooms/package.hub.json) |
+| [Trail](packages/trail/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/trail/package.hub.json) |
 <!-- marketplace:end -->

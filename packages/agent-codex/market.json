@@ -18,10 +18,9 @@
       "openai"
     ]
   },
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-codex-windows-x86_64.zip",
-  "logo": "logo.png",
-  "format": "zip",
-  "sha256": "23fe6bd864b2a5c6d21f02ffab8fda1418fc40db0c3d7c7d21c5cddd90103710",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-codex/package.hub.json",
+  "logo": "assets/agents/codex.png",
+  "format": "directory",
   "firstInstall": false,
   "source": "astrism"
 }

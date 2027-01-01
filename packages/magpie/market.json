@@ -9,10 +9,9 @@
   "accent": "blue",
   "author": "Astrism",
   "defaultDisabled": true,
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/magpie-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "684a0c06ad3357061408d593a3f4ca70c1731f758a7a9e2fdfbd81db6ac116fa",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/magpie/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

@@ -8,7 +8,7 @@
   "icon": "aster",
   "accent": "blue",
   "author": "Astrism",
-  "firstInstall": false,
+  "firstInstall": true,
   "presentation": {
     "shortName": "Aureole",
     "theme": {
@@ -17,9 +17,8 @@
     },
     "magpieMatchesAny": true
   },
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-native-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "ea95e6aafe869dadf2fa47b5fdfb96d7f34155e33b4fe3fb3ffdec681d73beec",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-native/package.hub.json",
+  "logo": "assets/agents/aster.svg",
+  "format": "directory",
   "source": "astrism"
 }

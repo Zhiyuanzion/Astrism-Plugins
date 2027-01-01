@@ -8,10 +8,9 @@
   "icon": "mirage",
   "accent": "violet",
   "author": "Astrism",
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/mirage-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "7e10c2151f99e25c936604483e7e620e8ddec6f9c5b2587cad14d9b57f6dfee6",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/mirage/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

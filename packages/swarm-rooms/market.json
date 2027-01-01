@@ -8,10 +8,9 @@
   "icon": "galaxia",
   "accent": "teal",
   "author": "Astrism",
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/swarm-rooms-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "7c0144411bfee45474a7edd6b2b538fde1f0645f708d0a0f36e963ac2b28cb86",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/swarm-rooms/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

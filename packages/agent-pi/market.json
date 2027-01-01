@@ -16,10 +16,9 @@
     },
     "magpieMatchesAny": true
   },
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-pi-windows-x86_64.zip",
-  "logo": "logo.webp",
-  "format": "zip",
-  "sha256": "1bffd69b707a2bdb097ef4b5e306ec334b86a3ea7e0b41bb4907bf9a93f1e90e",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-pi/package.hub.json",
+  "logo": "assets/agents/pi.webp",
+  "format": "directory",
   "firstInstall": false,
   "source": "astrism"
 }

@@ -9,10 +9,9 @@
   "accent": "amber",
   "author": "Astrism",
   "defaultDisabled": true,
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/spark-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "03230e019b6e584ad012289573434561305fa1dcbe2d3dc63f9e7553a80a1abb",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/spark/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

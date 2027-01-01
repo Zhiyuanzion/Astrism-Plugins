@@ -9,10 +9,9 @@
   "accent": "blue",
   "author": "Astrism",
   "defaultDisabled": true,
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/polarizer-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "23b2439f78009ff77b9d9d05a41197b19bad9b17add948729930cf5218a35674",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/polarizer/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

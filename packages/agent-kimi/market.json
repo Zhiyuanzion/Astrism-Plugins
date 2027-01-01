@@ -15,10 +15,9 @@
       "badge": "KIMI"
     }
   },
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-kimi-windows-x86_64.zip",
-  "logo": "logo.webp",
-  "format": "zip",
-  "sha256": "3512d265ae4fac7585eb54c2aa078488cc551e6ab52b3b5989d938a6435bc22a",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-kimi/package.hub.json",
+  "logo": "kimi.webp",
+  "format": "directory",
   "firstInstall": false,
   "source": "astrism"
 }

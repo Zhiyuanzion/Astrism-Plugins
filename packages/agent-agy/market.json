@@ -18,10 +18,9 @@
       "gemini"
     ]
   },
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/agent-agy-windows-x86_64.zip",
-  "logo": "logo.webp",
-  "format": "zip",
-  "sha256": "0ad22835286d90f25f91a3a34b68eaee4265741979954a8dfdf6bd78c981cc38",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-agy/package.hub.json",
+  "logo": "assets/agents/antigravity.webp",
+  "format": "directory",
   "firstInstall": false,
   "source": "astrism"
 }

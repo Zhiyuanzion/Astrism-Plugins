@@ -8,10 +8,9 @@
   "icon": "lumen",
   "accent": "blue",
   "author": "Astrism",
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/lumen-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "925fef2b4d7ed72f7e3cd162347b603fc6a00f1c093c1d276ce466ed6238ab34",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/lumen/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

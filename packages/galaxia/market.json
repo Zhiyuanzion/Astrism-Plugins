@@ -8,10 +8,9 @@
   "icon": "galaxia",
   "accent": "gold",
   "author": "Astrism",
-  "firstInstall": false,
-  "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/galaxia-windows-x86_64.zip",
-  "logo": "logo.svg",
-  "format": "zip",
-  "sha256": "448dfb785c9e47dc66dd1a440ace7aed770249216678d2443a0f58a8f4f6dc9a",
+  "firstInstall": true,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/galaxia/package.hub.json",
+  "logo": "icon.svg",
+  "format": "directory",
   "source": "astrism"
 }

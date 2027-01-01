@@ -1,85 +1,57 @@
-name: Publish Astrism plugin packages
+name: Update Astrism plugin directories
 
 on:
   workflow_dispatch:
     inputs:
       source_sha:
-        description: "Exact Astrism source commit SHA"
+        description: "Astrism source commit or ref"
         required: true
         type: string
-      version:
-        description: "Astrism version (e.g. 0.0.4)"
-        required: true
+      plugins:
+        description: "Optional comma-separated plugin IDs (blank builds all)"
+        required: false
         type: string
 
 permissions:
   contents: write
 
 concurrency:
-  group: publish-windows-plugin-packages
+  group: update-windows-plugin-directories
   cancel-in-progress: false
 
 jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - name: Checkout marketplace
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
           path: market
-      - name: Checkout Astrism source
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: Zhiyuanzion/Astrism
           ref: ${{ inputs.source_sha }}
           path: astrism
           persist-credentials: false
-      - name: Resolve release tag
-        id: release
-        shell: pwsh
-        env:
-          SOURCE_SHA: ${{ inputs.source_sha }}
-          VERSION: ${{ inputs.version }}
-        run: |
-          $sha = (git -C astrism rev-parse HEAD).Trim()
-          if ($sha -ne $env:SOURCE_SHA -or $env:VERSION -notmatch '^\d+\.\d+\.\d+$') {
-            throw "Use the exact source SHA and numeric version."
-          }
-          $tag = "v$env:VERSION-" + $sha.Substring(0,7)
-          "tag=$tag" >> $env:GITHUB_OUTPUT
-          "sha=$sha" >> $env:GITHUB_OUTPUT
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: x86_64-pc-windows-msvc
-      - name: Cache Cargo dependencies
-        uses: Swatinem/rust-cache@v2
+      - uses: Swatinem/rust-cache@v2
         with:
           workspaces: "astrism/src-tauri -> target"
-      - name: Build independent plugin packages
+      - name: Build selected plugins and update their directories
         working-directory: astrism
         shell: pwsh
         env:
-          RELEASE_TAG: ${{ steps.release.outputs.tag }}
+          PLUGINS: ${{ inputs.plugins }}
         run: |
-          $base = "https://github.com/${{ github.repository }}/releases/download/$env:RELEASE_TAG"
-          node tools/package-runtime.mjs --out dist --release-assets release-assets --base-url $base
+          $args = @('tools/package-runtime.mjs', '--out', 'dist')
+          if ($env:PLUGINS) { $args += @('--only', $env:PLUGINS) }
+          node @args
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python ../market/tools/package-market.py release-assets dist/installer/plugins/catalog.json market-assets ../market "$env:RELEASE_TAG" --repo "${{ github.repository }}"
+          python ../market/tools/package-market.py dist ../market --repo "${{ github.repository }}"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-      - name: Publish packages to marketplace releases
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ steps.release.outputs.tag }}
-          target_commitish: ${{ github.sha }}
-          name: Plugin packages · ${{ steps.release.outputs.tag }}
-          body: "Built from Astrism source commit ${{ steps.release.outputs.sha }}. Includes one installable ZIP per plugin and the default-module bootstrap."
-          prerelease: true
-          draft: false
-          files: astrism/market-assets/*
-          fail_on_unmatched_files: true
-      - name: Refresh discoverable catalog
+      - name: Commit plugin directories
         shell: pwsh
         run: |
           git -C market config user.name "github-actions[bot]"
@@ -87,7 +59,7 @@ jobs:
           git -C market add catalog/windows-x86_64.json packages README.md
           git -C market diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
-            git -C market commit -m "Update Windows plugin catalog"
+            git -C market commit -m "Update Windows plugin directories"
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
             git -C market push origin main
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
