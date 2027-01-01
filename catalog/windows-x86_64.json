@@ -1,1 +1,333 @@
-{"apiVersion":2,"packages":[]}
+{
+  "apiVersion": 2,
+  "packages": [
+    {
+      "id": "agent-agy",
+      "apiVersion": 2,
+      "name": "Antigravity",
+      "version": "1.0.0",
+      "description": "Antigravity (agy) · 原生 ACP 代理插件，提供独立权限与模型思考配置。",
+      "category": "本地代理",
+      "icon": "compass",
+      "accent": "violet",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Antigravity",
+        "theme": {
+          "color": "#256ce0",
+          "badge": "AGY"
+        },
+        "fuzzyKeywords": [
+          "gemini"
+        ]
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-agy-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-claude",
+      "apiVersion": 2,
+      "name": "Claude Code",
+      "version": "1.0.0",
+      "description": "本地 Claude Code CLI 代理插件，提供独立权限模式、思考等级（low/medium/high/max）、工具白名单与参数配置。",
+      "category": "本地代理",
+      "icon": "blocks",
+      "accent": "violet",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Claude",
+        "theme": {
+          "color": "#d97706",
+          "badge": "CC"
+        }
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-claude-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-codex",
+      "apiVersion": 2,
+      "name": "Codex",
+      "version": "1.0.0",
+      "description": "本地 Codex CLI 代理插件，提供独立审批与沙箱权限模式、思考等级与参数配置。",
+      "category": "本地代理",
+      "icon": "blocks",
+      "accent": "blue",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Codex",
+        "theme": {
+          "color": "#138a57",
+          "badge": "CDX"
+        },
+        "fuzzyKeywords": [
+          "openai"
+        ]
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-codex-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-dsh",
+      "apiVersion": 2,
+      "name": "DSH",
+      "version": "1.0.0",
+      "description": "本地 DeepSeek Harness (dsh) CLI 代理插件，提供独立权限模式、工具限制与参数配置。",
+      "category": "本地代理",
+      "icon": "note",
+      "accent": "blue",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "DSH",
+        "theme": {
+          "color": "#0284c7",
+          "badge": "DSH"
+        }
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-dsh-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-kimi",
+      "apiVersion": 2,
+      "name": "Kimi Code",
+      "version": "1.0.0",
+      "description": "Kimi Code · 原生 ACP · KAP 协作",
+      "category": "本地代理",
+      "icon": "terminal",
+      "accent": "lunar",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Kimi",
+        "theme": {
+          "color": "#4f6ef7",
+          "badge": "KIMI"
+        }
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-kimi-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-native",
+      "apiVersion": 2,
+      "name": "Aureole",
+      "version": "1.0.0",
+      "description": "独立的内置 Agent，通过 Astrism 模型网关选择模型，在应用中执行内置工具；不启动 CLI、Herdr 或 MCP 服务。",
+      "category": "本地代理",
+      "icon": "aster",
+      "accent": "blue",
+      "author": "Astrism",
+      "firstInstall": false,
+      "presentation": {
+        "shortName": "Aureole",
+        "theme": {
+          "color": "#6989b8",
+          "badge": "A"
+        },
+        "magpieMatchesAny": true
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-native-windows-x86_64.json"
+    },
+    {
+      "id": "agent-omp",
+      "apiVersion": 2,
+      "name": "OMP",
+      "version": "1.0.0",
+      "description": "OMP · 原生 ACP 代理插件，提供独立权限模式与思考等级配置。",
+      "category": "本地代理",
+      "icon": "compass",
+      "accent": "teal",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "OMP",
+        "theme": {
+          "color": "#7c3aed",
+          "badge": "OMP"
+        },
+        "magpieMatchesAny": true
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-omp-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "agent-pi",
+      "apiVersion": 2,
+      "name": "Pi",
+      "version": "1.0.0",
+      "description": "本地 Pi Coding Agent CLI 代理插件，提供独立权限模式、思考等级与工具/参数配置。",
+      "category": "本地代理",
+      "icon": "compass",
+      "accent": "teal",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Pi",
+        "theme": {
+          "color": "#64748b",
+          "badge": "Pi"
+        },
+        "magpieMatchesAny": true
+      },
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-agent-pi-windows-x86_64.json",
+      "firstInstall": false
+    },
+    {
+      "id": "aria2",
+      "apiVersion": 2,
+      "name": "aria2",
+      "version": "1.0.0",
+      "description": "添加、暂停和管理下载任务，在顶栏查看实时速度。为 Stella 提供下载和定时任务支持。",
+      "category": "下载",
+      "icon": "aria2",
+      "accent": "teal",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-aria2-windows-x86_64.json"
+    },
+    {
+      "id": "galaxia",
+      "apiVersion": 2,
+      "name": "Galaxia 集群",
+      "version": "1.0.0",
+      "description": "多代理星图协作集群（Galaxia & Dispersion）：支持通过 Stella 或 /galaxia 发起色散拆解（确认后色散 / 全自动色散）、实时星图画布、Lumen 卫星态与子代理抽屉插话控制。",
+      "category": "多代理协作",
+      "icon": "galaxia",
+      "accent": "gold",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-galaxia-windows-x86_64.json"
+    },
+    {
+      "id": "iris",
+      "apiVersion": 2,
+      "name": "Iris 可视化",
+      "version": "2.1.0",
+      "description": "三档可视化渲染引擎（Light 轻量声明式 / Standard 互动与状态持久化 / Boost 受限沙箱自定义界面），在对话流中安全呈现卡片、指标、可排序筛选表格、选项卡、清单、表单、SVG 图表与沙箱交互应用。",
+      "category": "界面渲染",
+      "icon": "iris",
+      "accent": "violet",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-iris-windows-x86_64.json"
+    },
+    {
+      "id": "local-llm",
+      "apiVersion": 2,
+      "name": "本地推理",
+      "version": "1.0.0",
+      "description": "自动探测并实时监控本机 PolyStrata、llama.cpp、Ollama、LM Studio 等推理引擎的模型、上下文、显存、槽位与吞吐状态。",
+      "category": "模型服务",
+      "icon": "local-llm",
+      "accent": "teal",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-local-llm-windows-x86_64.json"
+    },
+    {
+      "id": "lumen",
+      "apiVersion": 2,
+      "name": "Lumen",
+      "version": "1.1.0",
+      "description": "双层 Lumen 工作区状态系统：提供项目级（Git 状态、项目需求、项目轨迹）与会话级（目标、摘要、需求、轨迹）隔离状态，内嵌于侧栏项目头与对话顶栏。",
+      "category": "项目状态",
+      "icon": "lumen",
+      "accent": "blue",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-lumen-windows-x86_64.json"
+    },
+    {
+      "id": "magpie",
+      "apiVersion": 2,
+      "name": "Magpie",
+      "version": "1.0.0",
+      "description": "查看订阅额度、用量趋势、模型列表，并统一管理已接入 Agent 的 Magpie 资源库（Skills、MCP 与插件）。",
+      "category": "模型服务",
+      "icon": "magpie",
+      "accent": "blue",
+      "author": "Astrism",
+      "defaultDisabled": true,
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-magpie-windows-x86_64.json"
+    },
+    {
+      "id": "mirage",
+      "apiVersion": 2,
+      "name": "Mirage 记忆",
+      "version": "2.0.0",
+      "description": "Mirage 长期记忆与零依赖本地混合检索：扫描 Stella 主控对话、Galaxia 协作与本地 Agent 会话自动合成活体用户画像，内置中英文 BM25 + 时间衰减 + 置顶/置信度加权检索引擎。",
+      "category": "长期记忆",
+      "icon": "mirage",
+      "accent": "violet",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-mirage-windows-x86_64.json"
+    },
+    {
+      "id": "polarizer",
+      "apiVersion": 2,
+      "name": "Polarizer",
+      "version": "1.0.0",
+      "description": "模型请求脱敏与响应还原。敏感内容仅在本机保存加密指纹。",
+      "category": "模型服务",
+      "icon": "polarizer",
+      "accent": "blue",
+      "author": "Astrism",
+      "defaultDisabled": true,
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-polarizer-windows-x86_64.json"
+    },
+    {
+      "id": "spark",
+      "apiVersion": 2,
+      "name": "Spark 输入预测",
+      "version": "2.0.0",
+      "description": "下一句预测：Efficient 使用精简上下文，Boost 复用实际模型请求或原生会话分支。",
+      "category": "交互增强",
+      "icon": "spark",
+      "accent": "amber",
+      "author": "Astrism",
+      "defaultDisabled": true,
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-spark-windows-x86_64.json"
+    },
+    {
+      "id": "stella",
+      "apiVersion": 2,
+      "name": "Stella 助手",
+      "version": "1.0.0",
+      "description": "个人 AI 搭档与本地工作台助手（Stella）：支持 Work / Chat 双模式切换、本地文件读写与命令执行、与 Agent 会话直接通信、长期记忆管理与定时任务。",
+      "category": "个人助手与编排",
+      "icon": "stella",
+      "accent": "blue",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-stella-windows-x86_64.json"
+    },
+    {
+      "id": "swarm-rooms",
+      "apiVersion": 2,
+      "name": "多代理群聊",
+      "version": "1.0.0",
+      "description": "多 Agent 协同群聊（Swarm Rooms）：在独立群聊房间中拉入多个 Agent 成员，支持 @成员 点名、自动接力协作、独立模型/思考等级配置与项目目录绑定。",
+      "category": "多代理协作",
+      "icon": "galaxia",
+      "accent": "teal",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-swarm-rooms-windows-x86_64.json"
+    },
+    {
+      "id": "trail",
+      "apiVersion": 2,
+      "name": "Trail",
+      "version": "1.1.0",
+      "description": "实时追踪 Agent 的文件修改，在项目文件和代码预览中跟随编辑，补充脚本和终端写入记录。",
+      "category": "开发工具",
+      "icon": "trail",
+      "accent": "blue",
+      "author": "Astrism",
+      "firstInstall": false,
+      "packageUrl": "https://github.com/Zhiyuanzion/Astrism/releases/download/v0.0.4-5a7d437/plugin-trail-windows-x86_64.json"
+    }
+  ]
+}
