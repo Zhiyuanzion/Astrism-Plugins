@@ -66,16 +66,11 @@ jobs:
           $base = "https://github.com/${{ github.repository }}/releases/download/$env:RELEASE_TAG"
           node tools/package-runtime.mjs --out dist --release-assets release-assets --base-url $base
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node ../market/tools/prepare-catalog.mjs release-assets dist/installer/plugins/catalog.json ../market/icons "${{ github.repository }}"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           # Bootstrap contains only default local modules plus optional remote offers.
           Compress-Archive -Path dist/installer/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-bootstrap.zip
           Compress-Archive -Path dist/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-offline.zip
-          $catalogPath = "release-assets/plugin-catalog-windows-x86_64.json"
-          $catalog = Get-Content $catalogPath -Raw | ConvertFrom-Json
-          foreach ($p in $catalog.packages) {
-            $p.firstInstall = $false
-            $p | Add-Member -NotePropertyName source -NotePropertyValue astrism -Force
-          }
-          $catalog | ConvertTo-Json -Depth 40 | Set-Content $catalogPath -Encoding utf8NoBOM
           Get-ChildItem release-assets -File | Sort-Object Name | ForEach-Object {
             $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
             "$h  $($_.Name)"
@@ -105,7 +100,7 @@ jobs:
           $new | ConvertTo-Json -Depth 40 | Set-Content $path -Encoding utf8NoBOM
           git -C market config user.name "github-actions[bot]"
           git -C market config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C market add catalog/windows-x86_64.json
+          git -C market add catalog/windows-x86_64.json icons
           git -C market diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
             git -C market commit -m "Update Windows plugin catalog"

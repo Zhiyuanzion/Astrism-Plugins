@@ -23,6 +23,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-agy-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-agy.webp",
       "source": "astrism"
     },
     {
@@ -44,6 +45,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-claude-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-claude.webp",
       "source": "astrism"
     },
     {
@@ -68,6 +70,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-codex-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-codex.png",
       "source": "astrism"
     },
     {
@@ -89,6 +92,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-dsh-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-dsh.webp",
       "source": "astrism"
     },
     {
@@ -110,6 +114,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-kimi-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-kimi.webp",
       "source": "astrism"
     },
     {
@@ -132,6 +137,7 @@
         "magpieMatchesAny": true
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-native-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-native.svg",
       "source": "astrism"
     },
     {
@@ -154,6 +160,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-omp-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-omp.png",
       "source": "astrism"
     },
     {
@@ -176,6 +183,7 @@
       },
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-agent-pi-windows-x86_64.json",
       "firstInstall": false,
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/agent-pi.webp",
       "source": "astrism"
     },
     {
@@ -190,6 +198,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-aria2-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/aria2.svg",
       "source": "astrism"
     },
     {
@@ -204,6 +213,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-galaxia-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/galaxia.svg",
       "source": "astrism"
     },
     {
@@ -218,6 +228,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-iris-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/iris.svg",
       "source": "astrism"
     },
     {
@@ -232,6 +243,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-local-llm-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/local-llm.svg",
       "source": "astrism"
     },
     {
@@ -246,6 +258,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-lumen-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/lumen.svg",
       "source": "astrism"
     },
     {
@@ -261,6 +274,7 @@
       "defaultDisabled": true,
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-magpie-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/magpie.svg",
       "source": "astrism"
     },
     {
@@ -275,6 +289,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-mirage-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/mirage.svg",
       "source": "astrism"
     },
     {
@@ -290,6 +305,7 @@
       "defaultDisabled": true,
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-polarizer-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/polarizer.svg",
       "source": "astrism"
     },
     {
@@ -305,6 +321,7 @@
       "defaultDisabled": true,
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-spark-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/spark.svg",
       "source": "astrism"
     },
     {
@@ -319,6 +336,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-stella-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/stella.svg",
       "source": "astrism"
     },
     {
@@ -333,6 +351,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-swarm-rooms-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/swarm-rooms.svg",
       "source": "astrism"
     },
     {
@@ -347,6 +366,7 @@
       "author": "Astrism",
       "firstInstall": false,
       "packageUrl": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-5a7d437/plugin-trail-windows-x86_64.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/icons/trail.svg",
       "source": "astrism"
     }
   ]
