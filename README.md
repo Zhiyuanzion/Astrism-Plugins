@@ -23,6 +23,7 @@ License: MITNC 1.1.
 | [Aureole](packages/agent-native/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-native/package.hub.json) |
 | [OMP](packages/agent-omp/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-omp/package.hub.json) |
 | [Pi](packages/agent-pi/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-pi/package.hub.json) |
+| [Qoder CN](packages/agent-qoder/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-qoder/package.hub.json) |
 | [aria2](packages/aria2/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/aria2/package.hub.json) |
 | [Galaxia 集群](packages/galaxia/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/galaxia/package.hub.json) |
 | [Iris 可视化](packages/iris/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/iris/package.hub.json) |
