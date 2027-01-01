@@ -409,5 +409,9 @@
       "sha256": "287eb170e84969e179ddc77b4718bd82945f7405a28f844afdbdf0b7d69f245f",
       "source": "astrism"
     }
-  ]
+  ],
+  "bootstrap": {
+    "url": "https://github.com/Zhiyuanzion/Astrism-Plugins/releases/download/v0.0.4-972805c/astrism-plugins-windows-x64-bootstrap.zip",
+    "sha256": "c152e4c0fdd737425d87f1a2dc8f51601799faec40e3c3d45c8b21c7f8000229"
+  }
 }

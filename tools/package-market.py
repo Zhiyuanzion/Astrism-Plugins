@@ -88,7 +88,12 @@ index = args.market / "catalog" / f"{platform}.json"
 stable = read(index) if index.exists() else {"apiVersion": 2, "packages": []}
 ids = {p["id"] for p in catalog["packages"]}
 independent = [p for p in stable["packages"] if p.get("source") != "astrism" and p["id"] not in ids]
-stable = {"apiVersion": 2, "packages": catalog["packages"] + independent}
+bootstrap_file = args.output / "astrism-plugins-windows-x64-bootstrap.zip"
+stable = {
+    "apiVersion": 2,
+    "packages": catalog["packages"] + independent,
+    "bootstrap": {"url": f"{base}/{bootstrap_file.name}", "sha256": digest(bootstrap_file)},
+}
 write(index, stable)
 readme = args.market / "README.md"
 body = readme.read_text(encoding="utf-8")
