@@ -2,7 +2,7 @@
   "id": "agent-kimi",
   "apiVersion": 2,
   "name": "Kimi Code",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Kimi Code · 原生 ACP · KAP 协作",
   "category": "本地代理",
   "icon": "terminal",
