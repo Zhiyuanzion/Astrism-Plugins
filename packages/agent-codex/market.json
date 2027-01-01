@@ -2,7 +2,7 @@
   "id": "agent-codex",
   "apiVersion": 2,
   "name": "Codex",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "本地 Codex CLI 代理插件，提供独立审批与沙箱权限模式、思考等级与参数配置。",
   "category": "本地代理",
   "icon": "blocks",

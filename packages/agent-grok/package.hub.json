@@ -1,7 +1,7 @@
 {
   "id": "agent-grok",
   "name": "Cursor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 2,
   "author": "Astrism",
   "category": "本地代理",
@@ -134,5 +134,11 @@
   "firstInstall": false,
   "assets": [
     "assets/agents/cursor.png"
+  ],
+  "entry": "index.js",
+  "files": [
+    "discovery.css",
+    "discovery.js",
+    "index.js"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "agent-agy",
   "name": "Antigravity",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 2,
   "author": "Astrism",
   "category": "本地代理",
@@ -36,6 +36,8 @@
   "files": [
     "assets/agents/antigravity-mark-mono.svg",
     "assets/agents/antigravity-mark.svg",
+    "discovery.css",
+    "discovery.js",
     "identity.css",
     "index.js",
     "picker.js",
