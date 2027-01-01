@@ -20,7 +20,7 @@ License: MITNC 1.1.
 | [Claude Code](packages/agent-claude/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-claude/package.hub.json) |
 | [Codex](packages/agent-codex/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-codex/package.hub.json) |
 | [DSH](packages/agent-dsh/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-dsh/package.hub.json) |
-| [Grok Build](packages/agent-grok/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-grok/package.hub.json) |
+| [Cursor](packages/agent-grok/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-grok/package.hub.json) |
 | [Kimi Code](packages/agent-kimi/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-kimi/package.hub.json) |
 | [OMP](packages/agent-omp/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-omp/package.hub.json) |
 | [Pi](packages/agent-pi/) | [Manifest](https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-pi/package.hub.json) |

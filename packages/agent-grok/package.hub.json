@@ -1,14 +1,14 @@
 {
   "id": "agent-grok",
-  "name": "Grok Build",
+  "name": "Cursor",
   "version": "1.0.0",
   "apiVersion": 2,
   "author": "Astrism",
   "category": "本地代理",
   "icon": "terminal",
-  "logo": "assets/agents/grok.svg",
+  "logo": "assets/agents/cursor.png",
   "accent": "blue",
-  "description": "Grok Build（原 Cursor CLI）代理插件，通过 grok agent stdio 原生 ACP 提供流式回复、工具审批、模型选择及 Agent / Plan / Ask / 自动执行权限模式。",
+  "description": "Cursor（Grok Build CLI）代理插件，通过 grok agent stdio 原生 ACP 提供流式回复、工具审批、模型选择及 Agent / Plan / Ask / 自动执行权限模式。",
   "permissions": [
     "settings",
     "commands",
@@ -22,14 +22,14 @@
     "agent:grok"
   ],
   "presentation": {
-    "shortName": "Grok Build",
+    "shortName": "Cursor",
     "theme": {
       "color": "#111827",
-      "badge": "GB"
+      "badge": "C"
     }
   },
   "files": [
-    "assets/agents/grok.svg"
+    "assets/agents/cursor.png"
   ],
   "agent": {
     "key": "grok",
@@ -42,15 +42,15 @@
     "dispatchKey": "grok",
     "galaxiaAgentType": "grok",
     "magpieId": "grok",
-    "displayName": "Grok Build",
-    "fullName": "Grok Build",
+    "displayName": "Cursor",
+    "fullName": "Cursor",
     "mcpTransport": "acp",
     "definition": {
       "permissions": [
         {
           "value": "inherit",
           "label": "跟随 CLI",
-          "hint": "使用 Grok Build CLI 默认权限模式。",
+          "hint": "使用 Cursor CLI 默认权限模式。",
           "danger": false
         },
         {
@@ -76,7 +76,7 @@
           "label": "自动执行 (--always-approve)",
           "hint": "传入 --always-approve 自动批准所有工具执行。仅用于可信目录。",
           "danger": true,
-          "confirmMessage": "开启自动执行后，Grok Build 将跳过权限确认直接执行命令和修改文件。确定启用？"
+          "confirmMessage": "开启自动执行后，Cursor 将跳过权限确认直接执行命令和修改文件。确定启用？"
         }
       ],
       "thinkingLevels": [],
@@ -115,11 +115,11 @@
       "nativeAcp": {
         "preferResume": true,
         "reuseModeChanges": true,
-        "authMessage": "请先在终端执行 grok login 登录 Grok Build，再继续对话。",
+        "authMessage": "请先在终端执行 grok login 登录 Cursor（Grok Build），再继续对话。",
         "busyCode": "",
-        "busyMessage": "Grok Build 正在执行任务，当前消息未提交；可在任务结束后继续。",
-        "requiredMessage": "Grok Build 的 Astrism 对话需要原生 ACP（grok agent stdio），请检查本机安装和登录状态",
-        "invalidLaunch": "Grok Build 原生 ACP 需要有效的 grok.exe 可执行文件，且不支持 allowed_tools / disallowed_tools / extra_args，请检查插件设置"
+        "busyMessage": "Cursor 正在执行任务，当前消息未提交；可在任务结束后继续。",
+        "requiredMessage": "Cursor 的 Astrism 对话需要原生 ACP（grok agent stdio），请检查本机安装和登录状态",
+        "invalidLaunch": "Cursor 原生 ACP 需要有效的 grok.exe 可执行文件，且不支持 allowed_tools / disallowed_tools / extra_args，请检查插件设置"
       }
     }
   },
