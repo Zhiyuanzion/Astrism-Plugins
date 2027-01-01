@@ -15,7 +15,7 @@
       "badge": "KIMI"
     }
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-kimi/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-kimi/package.hub.json",
   "logo": "kimi.webp",
   "format": "directory",
   "firstInstall": false,

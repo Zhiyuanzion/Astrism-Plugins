@@ -8,8 +8,8 @@
   "icon": "aria2",
   "accent": "teal",
   "author": "Astrism",
-  "firstInstall": true,
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/aria2/package.hub.json",
+  "firstInstall": false,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/aria2/package.hub.json",
   "logo": "icon.svg",
   "format": "directory",
   "source": "astrism"

@@ -18,7 +18,7 @@
       "openai"
     ]
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-codex/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-codex/package.hub.json",
   "logo": "assets/agents/codex.png",
   "format": "directory",
   "firstInstall": false,

@@ -8,8 +8,8 @@
   "icon": "local-llm",
   "accent": "teal",
   "author": "Astrism",
-  "firstInstall": true,
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/local-llm/package.hub.json",
+  "firstInstall": false,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/local-llm/package.hub.json",
   "logo": "icon.svg",
   "format": "directory",
   "source": "astrism"

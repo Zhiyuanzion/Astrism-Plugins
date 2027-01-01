@@ -16,7 +16,7 @@
     },
     "magpieMatchesAny": true
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-omp/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-omp/package.hub.json",
   "logo": "assets/agents/omp.png",
   "format": "directory",
   "firstInstall": false,

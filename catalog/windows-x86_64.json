@@ -21,8 +21,8 @@
           "gemini"
         ]
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-agy/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-agy/assets/agents/antigravity.webp",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-agy/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-agy/assets/agents/antigravity.webp",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -44,8 +44,8 @@
           "badge": "CC"
         }
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-claude/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-claude/assets/agents/claude.webp",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-claude/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-claude/assets/agents/claude.webp",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -70,8 +70,8 @@
           "openai"
         ]
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-codex/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-codex/assets/agents/codex.png",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-codex/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-codex/assets/agents/codex.png",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -93,8 +93,8 @@
           "badge": "DSH"
         }
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-dsh/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-dsh/assets/agents/deepseek.webp",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-dsh/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-dsh/assets/agents/deepseek.webp",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -116,34 +116,10 @@
           "badge": "KIMI"
         }
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-kimi/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-kimi/kimi.webp",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-kimi/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-kimi/kimi.webp",
       "format": "directory",
       "firstInstall": false,
-      "source": "astrism"
-    },
-    {
-      "id": "agent-native",
-      "apiVersion": 2,
-      "name": "Aureole",
-      "version": "1.0.0",
-      "description": "独立的内置 Agent，通过 Astrism 模型网关选择模型，在应用中执行内置工具；不启动 CLI、Herdr 或 MCP 服务。",
-      "category": "本地代理",
-      "icon": "aster",
-      "accent": "blue",
-      "author": "Astrism",
-      "firstInstall": true,
-      "presentation": {
-        "shortName": "Aureole",
-        "theme": {
-          "color": "#6989b8",
-          "badge": "A"
-        },
-        "magpieMatchesAny": true
-      },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-native/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-native/assets/agents/aster.svg",
-      "format": "directory",
       "source": "astrism"
     },
     {
@@ -164,8 +140,8 @@
         },
         "magpieMatchesAny": true
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-omp/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-omp/assets/agents/omp.png",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-omp/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-omp/assets/agents/omp.png",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -188,8 +164,8 @@
         },
         "magpieMatchesAny": true
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-pi/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-pi/assets/agents/pi.webp",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-pi/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-pi/assets/agents/pi.webp",
       "format": "directory",
       "firstInstall": false,
       "source": "astrism"
@@ -211,8 +187,8 @@
           "badge": "QC"
         }
       },
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-qoder/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/main/packages/agent-qoder/logo.svg",
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-qoder/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-qoder/logo.svg",
       "format": "directory",
       "firstInstall": false,
       "source": "community"
@@ -227,41 +203,9 @@
       "icon": "aria2",
       "accent": "teal",
       "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/aria2/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/aria2/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "galaxia",
-      "apiVersion": 2,
-      "name": "Galaxia 集群",
-      "version": "1.0.0",
-      "description": "多代理星图协作集群（Galaxia & Dispersion）：支持通过 Stella 或 /galaxia 发起色散拆解（确认后色散 / 全自动色散）、实时星图画布、Lumen 卫星态与子代理抽屉插话控制。",
-      "category": "多代理协作",
-      "icon": "galaxia",
-      "accent": "gold",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/galaxia/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/galaxia/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "iris",
-      "apiVersion": 2,
-      "name": "Iris 可视化",
-      "version": "2.1.0",
-      "description": "三档可视化渲染引擎（Light 轻量声明式 / Standard 互动与状态持久化 / Boost 受限沙箱自定义界面），在对话流中安全呈现卡片、指标、可排序筛选表格、选项卡、清单、表单、SVG 图表与沙箱交互应用。",
-      "category": "界面渲染",
-      "icon": "iris",
-      "accent": "violet",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/iris/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/iris/icon.svg",
+      "firstInstall": false,
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/aria2/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/aria2/icon.svg",
       "format": "directory",
       "source": "astrism"
     },
@@ -275,25 +219,9 @@
       "icon": "local-llm",
       "accent": "teal",
       "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/local-llm/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/local-llm/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "lumen",
-      "apiVersion": 2,
-      "name": "Lumen",
-      "version": "1.1.0",
-      "description": "双层 Lumen 工作区状态系统：提供项目级（Git 状态、项目需求、项目轨迹）与会话级（目标、摘要、需求、轨迹）隔离状态，内嵌于侧栏项目头与对话顶栏。",
-      "category": "项目状态",
-      "icon": "lumen",
-      "accent": "blue",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/lumen/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/lumen/icon.svg",
+      "firstInstall": false,
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/local-llm/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/local-llm/icon.svg",
       "format": "directory",
       "source": "astrism"
     },
@@ -308,25 +236,9 @@
       "accent": "blue",
       "author": "Astrism",
       "defaultDisabled": true,
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/magpie/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/magpie/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "mirage",
-      "apiVersion": 2,
-      "name": "Mirage 记忆",
-      "version": "2.0.0",
-      "description": "Mirage 长期记忆与零依赖本地混合检索：扫描 Stella 主控对话、Galaxia 协作与本地 Agent 会话自动合成活体用户画像，内置中英文 BM25 + 时间衰减 + 置顶/置信度加权检索引擎。",
-      "category": "长期记忆",
-      "icon": "mirage",
-      "accent": "violet",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/mirage/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/mirage/icon.svg",
+      "firstInstall": false,
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/magpie/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/magpie/icon.svg",
       "format": "directory",
       "source": "astrism"
     },
@@ -341,74 +253,9 @@
       "accent": "blue",
       "author": "Astrism",
       "defaultDisabled": true,
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/polarizer/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/polarizer/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "spark",
-      "apiVersion": 2,
-      "name": "Spark 输入预测",
-      "version": "2.0.0",
-      "description": "下一句预测：Efficient 使用精简上下文，Boost 复用实际模型请求或原生会话分支。",
-      "category": "交互增强",
-      "icon": "spark",
-      "accent": "amber",
-      "author": "Astrism",
-      "defaultDisabled": true,
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/spark/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/spark/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "stella",
-      "apiVersion": 2,
-      "name": "Stella 助手",
-      "version": "1.0.0",
-      "description": "个人 AI 搭档与本地工作台助手（Stella）：支持 Work / Chat 双模式切换、本地文件读写与命令执行、与 Agent 会话直接通信、长期记忆管理与定时任务。",
-      "category": "个人助手与编排",
-      "icon": "stella",
-      "accent": "blue",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/stella/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/stella/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "swarm-rooms",
-      "apiVersion": 2,
-      "name": "多代理群聊",
-      "version": "1.0.0",
-      "description": "多 Agent 协同群聊（Swarm Rooms）：在独立群聊房间中拉入多个 Agent 成员，支持 @成员 点名、自动接力协作、独立模型/思考等级配置与项目目录绑定。",
-      "category": "多代理协作",
-      "icon": "galaxia",
-      "accent": "teal",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/swarm-rooms/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/swarm-rooms/icon.svg",
-      "format": "directory",
-      "source": "astrism"
-    },
-    {
-      "id": "trail",
-      "apiVersion": 2,
-      "name": "Trail",
-      "version": "1.1.0",
-      "description": "实时追踪 Agent 的文件修改，在项目文件和代码预览中跟随编辑，补充脚本和终端写入记录。",
-      "category": "开发工具",
-      "icon": "trail",
-      "accent": "blue",
-      "author": "Astrism",
-      "firstInstall": true,
-      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/trail/package.hub.json",
-      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/trail/icon.svg",
+      "firstInstall": false,
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/polarizer/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/polarizer/icon.svg",
       "format": "directory",
       "source": "astrism"
     }

@@ -9,8 +9,8 @@
   "accent": "blue",
   "author": "Astrism",
   "defaultDisabled": true,
-  "firstInstall": true,
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/polarizer/package.hub.json",
+  "firstInstall": false,
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/polarizer/package.hub.json",
   "logo": "icon.svg",
   "format": "directory",
   "source": "astrism"

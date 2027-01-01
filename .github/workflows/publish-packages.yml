@@ -45,9 +45,9 @@ jobs:
         env:
           PLUGINS: ${{ inputs.plugins }}
         run: |
-          $args = @('tools/package-runtime.mjs', '--out', 'dist')
-          if ($env:PLUGINS) { $args += @('--only', $env:PLUGINS) }
-          node @args
+          $buildArgs = @('tools/package-runtime.mjs', '--market', '--out', 'dist')
+          if ($env:PLUGINS) { $buildArgs += @('--only', $env:PLUGINS) }
+          node @buildArgs
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python ../market/tools/package-market.py dist ../market --repo "${{ github.repository }}"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

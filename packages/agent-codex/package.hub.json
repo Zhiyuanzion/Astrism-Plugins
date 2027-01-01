@@ -216,5 +216,6 @@
         "url": "backend/windows-x86_64/agent.exe"
       }
     }
-  }
+  },
+  "firstInstall": false
 }

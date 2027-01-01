@@ -15,7 +15,7 @@
       "badge": "CC"
     }
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-claude/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-claude/package.hub.json",
   "logo": "assets/agents/claude.webp",
   "format": "directory",
   "firstInstall": false,

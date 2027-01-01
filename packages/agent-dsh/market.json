@@ -15,7 +15,7 @@
       "badge": "DSH"
     }
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-dsh/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-dsh/package.hub.json",
   "logo": "assets/agents/deepseek.webp",
   "format": "directory",
   "firstInstall": false,

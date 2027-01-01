@@ -18,7 +18,7 @@
       "gemini"
     ]
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-agy/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-agy/package.hub.json",
   "logo": "assets/agents/antigravity.webp",
   "format": "directory",
   "firstInstall": false,

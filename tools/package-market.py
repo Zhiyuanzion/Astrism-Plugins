@@ -11,7 +11,7 @@ parser.add_argument("market", type=pathlib.Path)
 parser.add_argument("--repo", default="Zhiyuanzion/Astrism-Plugins")
 args = parser.parse_args()
 platform = "windows-x86_64"
-raw = f"https://raw.githubusercontent.com/{args.repo}/HEAD/packages"
+raw = f"https://raw.githubusercontent.com/{args.repo}/release/packages"
 read = lambda p: json.loads(p.read_bytes())
 def write(p, value):
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -31,6 +31,8 @@ rows = {row["id"]: row for row in existing}
 for row in read(args.dist / "plugins/catalog.json")["packages"]:
     pid = row["id"]
     manifest = read(dist_path(row["packageUrl"]))
+    if manifest.get("builtIn"):
+        continue
     folder = args.market / "packages" / pid
     folder.mkdir(parents=True, exist_ok=True)
     for field in ("files", "assets"):
@@ -50,7 +52,7 @@ for row in read(args.dist / "plugins/catalog.json")["packages"]:
         artifact.pop("sha256", None)
     write(folder / "package.hub.json", manifest)
     row.pop("sha256", None)
-    row.update(packageUrl=f"{raw}/{pid}/package.hub.json", format="directory", source="astrism")
+    row.update(packageUrl=f"{raw}/{pid}/package.hub.json", format="directory", firstInstall=False, source="astrism")
     logo = manifest.get("logo")
     if logo:
         row["logo"] = f"{raw}/{pid}/{logo}"

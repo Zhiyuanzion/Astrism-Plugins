@@ -15,7 +15,7 @@
       "badge": "QC"
     }
   },
-  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/HEAD/packages/agent-qoder/package.hub.json",
+  "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-qoder/package.hub.json",
   "logo": "assets/agents/qoder.svg",
   "format": "directory",
   "firstInstall": false,
