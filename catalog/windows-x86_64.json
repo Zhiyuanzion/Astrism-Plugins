@@ -100,6 +100,29 @@
       "source": "astrism"
     },
     {
+      "id": "agent-grok",
+      "apiVersion": 2,
+      "name": "Grok Build",
+      "version": "1.0.0",
+      "description": "Grok Build（原 Cursor CLI）代理插件，通过 grok agent stdio 原生 ACP 提供流式回复、工具审批、模型选择及 Agent / Plan / Ask / 自动执行权限模式。",
+      "category": "本地代理",
+      "icon": "terminal",
+      "accent": "blue",
+      "author": "Astrism",
+      "presentation": {
+        "shortName": "Grok Build",
+        "theme": {
+          "color": "#111827",
+          "badge": "GB"
+        }
+      },
+      "packageUrl": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-grok/package.hub.json",
+      "logo": "https://raw.githubusercontent.com/Zhiyuanzion/Astrism-Plugins/release/packages/agent-grok/assets/agents/grok.svg",
+      "format": "directory",
+      "firstInstall": false,
+      "source": "community"
+    },
+    {
       "id": "agent-kimi",
       "apiVersion": 2,
       "name": "Kimi Code",
