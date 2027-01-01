@@ -1,0 +1,115 @@
+name: Publish Astrism plugin packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: "Exact Astrism source commit SHA"
+        required: true
+        type: string
+      version:
+        description: "Astrism version (e.g. 0.0.4)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-windows-plugin-packages
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout marketplace
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: market
+      - name: Checkout Astrism source
+        uses: actions/checkout@v4
+        with:
+          repository: Zhiyuanzion/Astrism
+          ref: ${{ inputs.source_sha }}
+          path: astrism
+          persist-credentials: false
+      - name: Resolve release tag
+        id: release
+        shell: pwsh
+        env:
+          SOURCE_SHA: ${{ inputs.source_sha }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          $sha = (git -C astrism rev-parse HEAD).Trim()
+          if ($sha -ne $env:SOURCE_SHA -or $env:VERSION -notmatch '^\d+\.\d+\.\d+$') {
+            throw "Use the exact source SHA and numeric version."
+          }
+          $tag = "v$env:VERSION-" + $sha.Substring(0,7)
+          "tag=$tag" >> $env:GITHUB_OUTPUT
+          "sha=$sha" >> $env:GITHUB_OUTPUT
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "astrism/src-tauri -> target"
+      - name: Build independent plugin packages
+        working-directory: astrism
+        shell: pwsh
+        env:
+          RELEASE_TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          $base = "https://github.com/${{ github.repository }}/releases/download/$env:RELEASE_TAG"
+          node tools/package-runtime.mjs --out dist --release-assets release-assets --base-url $base
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          # Bootstrap contains only default local modules plus optional remote offers.
+          Compress-Archive -Path dist/installer/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-bootstrap.zip
+          Compress-Archive -Path dist/plugins -DestinationPath release-assets/astrism-plugins-windows-x64-offline.zip
+          $catalogPath = "release-assets/plugin-catalog-windows-x86_64.json"
+          $catalog = Get-Content $catalogPath -Raw | ConvertFrom-Json
+          foreach ($p in $catalog.packages) {
+            $p.firstInstall = $false
+            $p | Add-Member -NotePropertyName source -NotePropertyValue astrism -Force
+          }
+          $catalog | ConvertTo-Json -Depth 40 | Set-Content $catalogPath -Encoding utf8NoBOM
+          Get-ChildItem release-assets -File | Sort-Object Name | ForEach-Object {
+            $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$h  $($_.Name)"
+          } | Set-Content release-assets/SHA256SUMS.txt -Encoding ascii
+      - name: Publish packages to marketplace releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.release.outputs.tag }}
+          target_commitish: ${{ github.sha }}
+          name: Plugin packages · ${{ steps.release.outputs.tag }}
+          body: "Built from Astrism source commit ${{ steps.release.outputs.sha }}. Includes the plugin manifests, native backends, offline archive, and default-module bootstrap."
+          prerelease: true
+          draft: false
+          files: astrism/release-assets/*
+          fail_on_unmatched_files: true
+      - name: Refresh discoverable catalog
+        shell: pwsh
+        run: |
+          $path = "market/catalog/windows-x86_64.json"
+          $new = Get-Content astrism/release-assets/plugin-catalog-windows-x86_64.json -Raw | ConvertFrom-Json
+          if (Test-Path $path) {
+            $old = Get-Content $path -Raw | ConvertFrom-Json
+            $ids = @($new.packages | ForEach-Object { $_.id })
+            $independent = @($old.packages | Where-Object { $_.source -ne 'astrism' -and $_.id -notin $ids })
+            $new.packages = @($new.packages) + $independent
+          }
+          $new | ConvertTo-Json -Depth 40 | Set-Content $path -Encoding utf8NoBOM
+          git -C market config user.name "github-actions[bot]"
+          git -C market config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C market add catalog/windows-x86_64.json
+          git -C market diff --cached --quiet
+          if ($LASTEXITCODE -eq 1) {
+            git -C market commit -m "Update Windows plugin catalog"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            git -C market push origin main
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
