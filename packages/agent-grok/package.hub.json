@@ -28,9 +28,6 @@
       "badge": "C"
     }
   },
-  "files": [
-    "assets/agents/cursor.png"
-  ],
   "agent": {
     "key": "grok",
     "aliases": [
@@ -134,5 +131,8 @@
       }
     }
   },
-  "firstInstall": false
+  "firstInstall": false,
+  "assets": [
+    "assets/agents/cursor.png"
+  ]
 }
